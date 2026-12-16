@@ -28,3 +28,7 @@ Từ 866 thẻ (đợt chuẩn hóa 1) lên **1.010 thẻ / 44 cột**.
 - Audio URL vẫn 150/1.010 (chưa sinh mp3 cho thẻ còn lại).
 - Chưa có cột đục lỗ (cloze) cho Practice.
 - Nhóm "Cấu trúc & Diễn đạt khác" còn 18 thẻ thật sự khó xếp; họ "Mẫu ngữ pháp độc lập" 527 thẻ (nhiều mẫu không thuộc họ chung rõ ràng).
+
+## Show More 2 tầng + cập nhật VPS (2026-12-17)
+- Mặt sau áp logic Show More như deck từ vựng 41: hiện ngay nghĩa + bối cảnh + chip chú ý + cách kết hợp + ví dụ 1; bấm Show More mở phân tích cách nhớ, từ đi kèm, ví dụ 2–3, lưu ý, phân biệt, mẫu tương đương, dấu hiệu đề thi, insight chuyên sâu (tag `g_insight` mới).
+- Đã cập nhật trực tiếp deck ngữ pháp (id 3) trên VPS Vocaburn: 901 → 1.010 thẻ, giữ id/tiến độ 866 thẻ cũ, thêm 144 thẻ mới, xóa 35 thẻ trùng đã gộp; backup DB trước khi ghi.
