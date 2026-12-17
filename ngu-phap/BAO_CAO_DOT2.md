@@ -32,3 +32,12 @@ Từ 866 thẻ (đợt chuẩn hóa 1) lên **1.010 thẻ / 44 cột**.
 ## Show More 2 tầng + cập nhật VPS (2026-12-17)
 - Mặt sau áp logic Show More như deck từ vựng 41: hiện ngay nghĩa + bối cảnh + chip chú ý + cách kết hợp + ví dụ 1; bấm Show More mở phân tích cách nhớ, từ đi kèm, ví dụ 2–3, lưu ý, phân biệt, mẫu tương đương, dấu hiệu đề thi, insight chuyên sâu (tag `g_insight` mới).
 - Đã cập nhật trực tiếp deck ngữ pháp (id 3) trên VPS Vocaburn: 901 → 1.010 thẻ, giữ id/tiến độ 866 thẻ cũ, thêm 144 thẻ mới, xóa 35 thẻ trùng đã gộp; backup DB trước khi ghi.
+
+## Đợt sửa 745 điểm nội dung (2026-12-17)
+Rà đọc từng thẻ 1.010 thẻ: 745 finding (88 cao, 374 trung bình, 283 thấp) trên 582 thẻ. Đã sửa toàn bộ bằng 1.143 mục sửa cột, gộp 7 thẻ trùng thật (〜によって, 〜にきまっている/に決まっている, 〜すぎる, 〜ついでに/序でに, たとえ〜ても/例え…ても, 〜ではないか, 〜ことになっている) → **1.003 thẻ** (N5 65, N4 124, N3 266, N2 353, N1 195).
+- Xóa sạch 32 thẻ `lưu_ý` chứa raw dict/HTML hỏng (và audio text liên quan).
+- Sửa `kết_hợp_ngắn` 189 thẻ (gồm họ lỗi Aだ/Nだ), `lưu_ý` 136, `mẫu_tương_đương` 95 (sai/ngược nghĩa đã sửa hoặc để trống; còn 701 thẻ có tương đương), nhãn sắc thái/văn phong/trang trọng/ý chí/mức độ, ví dụ/dịch 96+107 mục, nghĩa 63.
+- Đồng bộ lại mặt trước 248 thẻ, hộp kết hợp 189 thẻ, furigana cho ví dụ mới.
+- Kiểm tra: front/id duy nhất 1.003/1.003, order liên tục, không cột lõi trống, Data/Data_Formula 0 diff, raw dict còn 0.
+- Đã cập nhật deck ngữ pháp id 3 trên VPS (backup DB trước khi ghi, site HTTP 200).
+- Còn lại: audio URL 150/1.003, insight 251 thẻ, chưa có cloze, ⭐⭐⭐ vẫn 628/1.003 (62%) — nhãn mức độ đã sửa các trường hợp ngược rõ ràng nhưng chưa hiệu chỉnh toàn thang.
